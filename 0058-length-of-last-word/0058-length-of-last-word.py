@@ -1,14 +1,9 @@
 class Solution(object):
-    def lengthOfLastWord(self, s):
-        s=reversed(s)
+    def lengthOfLastWord(self,s):
+        s=s.strip()
         count=0
-        for char in s:
-            if count==0 and char==" ":
-                continue
-            elif char.isalpha():
-                count+=1
-            elif char==" ":
+        for i in range(len(s)-1,-1,-1):
+            if s[i]==" ":
                 break
-
+            count+=1
         return count
-        
