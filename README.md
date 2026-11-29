@@ -2,7 +2,7 @@
 
 # 🧠 Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-250-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-251-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-2_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-29--11--2026-green?style=for-the-badge)
 
@@ -17,15 +17,15 @@
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **65** |
-| 🟡 Medium | **173** |
+| 🟡 Medium | **174** |
 | 🔴 Hard | **12** |
-| **Total** | **250** |
+| **Total** | **251** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Python | **249** |
+| Python | **250** |
 | c_cpp | **1** |
 
 ## 📂 Repository Structure
@@ -48,18 +48,3 @@
 *Last updated: 2026-11-29* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## String
-|  |
-| ------- |
-| [1143-longest-common-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/1143-longest-common-subsequence) |
-## Dynamic Programming
-|  |
-| ------- |
-| [1143-longest-common-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/1143-longest-common-subsequence) |
-## Longest Common Subsequence
-|  |
-| ------- |
-| [1143-longest-common-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/1143-longest-common-subsequence) |
-<!---LeetCode Topics End-->
