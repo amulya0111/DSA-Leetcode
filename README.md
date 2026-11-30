@@ -48,3 +48,18 @@
 *Last updated: 2026-11-29* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/1143-longest-common-subsequence) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/1143-longest-common-subsequence) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/1143-longest-common-subsequence) |
+<!---LeetCode Topics End-->
