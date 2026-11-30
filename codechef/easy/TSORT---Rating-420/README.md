@@ -44,7 +44,7 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-28T17:47:27.359Z  
+**Submitted:** 2026-11-30T18:01:59.898Z  
 
 ```py
 import sys
