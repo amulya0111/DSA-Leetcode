@@ -27,15 +27,30 @@ class Solution(object):
         #             dp[i][j]= max(dp[i+1][j],dp[i][j+1])
         # return dp[0][0]
 
-        # SINGLE ARRAY APPROACH :
-        # treat m as a column like target 
+        # # SINGLE ARRAY APPROACH :
+        # # treat m as a column like target(okay bachha?)
+        # prev=[0]*(m+1)
+        # dp=[0]*(m+1)
+        # for i in range(n-1,-1,-1):
+        #     for j in range(m-1,-1,-1):
+        #         if text1[i]==text2[j]:
+        #             dp[j]= 1+prev[j+1]
+        #         else:
+        #             dp[j]= max(prev[j],dp[j+1])
+        #     prev=dp[:]
+        # return prev[0]
+        # # ab jao soo jao :3
         prev=[0]*(m+1)
         dp=[0]*(m+1)
+        result=[]
         for i in range(n-1,-1,-1):
             for j in range(m-1,-1,-1):
                 if text1[i]==text2[j]:
+                    result.append(text1[i])
                     dp[j]= 1+prev[j+1]
                 else:
                     dp[j]= max(prev[j],dp[j+1])
             prev=dp[:]
+        result=result[::-1]
+        print(result)
         return prev[0]
