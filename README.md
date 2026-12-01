@@ -48,3 +48,14 @@
 *Last updated: 2026-12-01* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [0072-edit-distance](https://github.com/amulya0111/DSA-Leetcode/tree/master/0072-edit-distance) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0072-edit-distance](https://github.com/amulya0111/DSA-Leetcode/tree/master/0072-edit-distance) |
+<!---LeetCode Topics End-->
