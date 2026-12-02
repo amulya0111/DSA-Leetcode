@@ -48,3 +48,22 @@
 *Last updated: 2026-12-02* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/amulya0111/DSA-Leetcode/tree/master/0044-wildcard-matching) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/amulya0111/DSA-Leetcode/tree/master/0044-wildcard-matching) |
+## Greedy
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/amulya0111/DSA-Leetcode/tree/master/0044-wildcard-matching) |
+## Recursion
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/amulya0111/DSA-Leetcode/tree/master/0044-wildcard-matching) |
+<!---LeetCode Topics End-->
