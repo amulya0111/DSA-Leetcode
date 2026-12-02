@@ -53,9 +53,9 @@ Explanation: '?' matches 'c', but the second letter is 'a', which does not matc
 ## Solution
 
 **Language:** Python  
-**Runtime:** 1967 ms (beats 5.07%)  
-**Memory:** 43.7 MB (beats 12.38%)  
-**Submitted:** 2026-12-02T16:58:17.765Z  
+**Runtime:** 1680 ms (beats 5.07%)  
+**Memory:** 12.3 MB (beats 51.69%)  
+**Submitted:** 2026-12-02T17:02:50.936Z  
 
 ```py
 class Solution(object):
@@ -95,40 +95,77 @@ class Solution(object):
         # dp=[[-1]*m for i in range(n)]
         # return match(len(s)-1,len(p)-1,s,p,dp)
 
-        # TABULATE 
-        dp=[[-1]*(m+1) for i in range(n+1)]
+        # # TABULATE 
+        # dp=[[-1]*(m+1) for i in range(n+1)]
+        # for i in range(n+1):
+        #     for j in range(m+1):
+        #         # as it is a 1 based indexing , the <0 ==0 base cases will increment 
+        #         # if both are exhausted
+        #         if i==0 and j==0:
+        #             dp[i][j]= True
+        #             continue
+        #         if i==0 and j>0:
+        #             # if p is left , it has to be all stars                                               
+        #             dp[i][j]= True
+        #             for k in range(1,j+1):
+        #                 if p[k-1]=="*":
+        #                     continue
+        #                 else:
+        #                     dp[i][j]= False
+        #                     break
+                    
+        #             continue
+        #         # if p is gone , nothing is left to be compared with OG s
+        #         if i>0 and j==0:
+        #             dp[i][j]= False
+        #             continue
+        #         if p[j-1]=="?" or p[j-1]==s[i-1]:
+        #             dp[i][j]= dp[i-1][j-1]
+        #             continue
+        #         if p[j-1]=="*":
+        #             dp[i][j]= dp[i-1][j] or dp[i][j-1]
+        #             continue                  
+        #         else :
+        #             dp[i][j]=False
+        #             continue
+        # return dp[n][m] 
+
+        # SINGLE-ARRAY OPTIMIZATION
+        prev=[-1]*(m+1)
+        dp=[-1]*(m+1)
         for i in range(n+1):
             for j in range(m+1):
                 # as it is a 1 based indexing , the <0 ==0 base cases will increment 
                 # if both are exhausted
                 if i==0 and j==0:
-                    dp[i][j]= True
+                    dp[j]= True
                     continue
                 if i==0 and j>0:
                     # if p is left , it has to be all stars                                               
-                    dp[i][j]= True
+                    dp[j]= True
                     for k in range(1,j+1):
                         if p[k-1]=="*":
                             continue
                         else:
-                            dp[i][j]= False
+                            dp[j]= False
                             break
                     
                     continue
                 # if p is gone , nothing is left to be compared with OG s
                 if i>0 and j==0:
-                    dp[i][j]= False
+                    dp[j]= False
                     continue
                 if p[j-1]=="?" or p[j-1]==s[i-1]:
-                    dp[i][j]= dp[i-1][j-1]
+                    dp[j]= prev[j-1]
                     continue
                 if p[j-1]=="*":
-                    dp[i][j]= dp[i-1][j] or dp[i][j-1]
+                    dp[j]= prev[j] or dp[j-1]
                     continue                  
                 else :
-                    dp[i][j]=False
+                    dp[j]=False
                     continue
-        return dp[n][m] 
+            prev=dp[:]
+        return prev[m]
 ```
 
 ---
