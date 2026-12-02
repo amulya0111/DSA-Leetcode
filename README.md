@@ -2,7 +2,7 @@
 
 # 🧠 Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-256-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-257-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-5_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-02--12--2026-green?style=for-the-badge)
 
@@ -18,14 +18,14 @@
 |:---:|:---:|
 | 🟢 Easy | **66** |
 | 🟡 Medium | **178** |
-| 🔴 Hard | **12** |
-| **Total** | **256** |
+| 🔴 Hard | **13** |
+| **Total** | **257** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Python | **255** |
+| Python | **256** |
 | c_cpp | **1** |
 
 ## 📂 Repository Structure
@@ -48,22 +48,3 @@
 *Last updated: 2026-12-02* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## String
-|  |
-| ------- |
-| [0044-wildcard-matching](https://github.com/amulya0111/DSA-Leetcode/tree/master/0044-wildcard-matching) |
-## Dynamic Programming
-|  |
-| ------- |
-| [0044-wildcard-matching](https://github.com/amulya0111/DSA-Leetcode/tree/master/0044-wildcard-matching) |
-## Greedy
-|  |
-| ------- |
-| [0044-wildcard-matching](https://github.com/amulya0111/DSA-Leetcode/tree/master/0044-wildcard-matching) |
-## Recursion
-|  |
-| ------- |
-| [0044-wildcard-matching](https://github.com/amulya0111/DSA-Leetcode/tree/master/0044-wildcard-matching) |
-<!---LeetCode Topics End-->
