@@ -52,9 +52,9 @@ exection -> execution (insert 'u')
 ## Solution
 
 **Language:** Python  
-**Runtime:** 90 ms (beats 45.40%)  
-**Memory:** 15.3 MB (beats 79.03%)  
-**Submitted:** 2026-12-01T16:52:53.325Z  
+**Runtime:** 68 ms (beats 92.52%)  
+**Memory:** 12.2 MB (beats 91.85%)  
+**Submitted:** 2026-12-03T03:33:43.550Z  
 
 ```py
 class Solution(object):
@@ -66,43 +66,73 @@ class Solution(object):
         """
         # # RECURSIVE
         # def find(i,j,word1,word2):
-        #     if i==len(word1):
-        #         return len(word2)-j
-        #     if j==len(word2):
-        #         return len(word1)-i
+        #     if i<0:
+        #         return j+1
+        #     if j<0:
+        #         return i+1
         #     if word1[i]==word2[j]:
-        #         return 0+find(i+1,j+1,word1,word2)
-        #     insert= find(i,  j+1,word1,word2)
-        #     delete= find(i+1,j  ,word1,word2)
-        #     replace=find(i+1,j+1,word1,word2)
+        #         return 0+find(i-1,j-1,word1,word2)
+        #     insert= find(i,  j-1,word1,word2)
+        #     delete= find(i-1,j  ,word1,word2)
+        #     replace=find(i-1,j-1,word1,word2)
         #     return 1+ min(insert,delete,replace)
-        # return find(0,0,word1,word2)
+        # return find(len(word1)-1,len(word2)-1,word1,word2)
 
 
-        # TABULATEE
+        # # TABULATEE
+        # n=len(word1)
+        # m=len(word2)
+
+        # dp=[[0]*(m+1) for i in range(n+1)]
+
+        # for i in range(n+1):
+        #     dp[i][0]=i
+
+        # for j in range(m+1):
+        #     dp[0][j]=j
+
+        # for i in range(1,n+1):
+        #     for j in range(1,m+1):
+        #         if word1[i-1]==word2[j-1]:
+        #             dp[i][j]=dp[i-1][j-1]
+        #         else:
+        #             dp[i][j]=1+min(
+        #                 dp[i][j-1],
+        #                 dp[i-1][j],
+        #                 dp[i-1][j-1]
+        #             )
+
+        # return dp[n][m]
+
+        # SINGLE-ARRAY: 
         n=len(word1)
         m=len(word2)
 
-        dp=[[0]*(m+1) for i in range(n+1)]
+        dp=[0]*(m+1) 
+        prev=[0]*(m+1)
+        # for i in range(n+1):
+        #     dp[i][0]=i
 
-        for i in range(n+1):
-            dp[i][0]=i
-
+        # for j in range(m+1):
+        #     dp[0][j]=j
+        # we will just add in prev row
         for j in range(m+1):
-            dp[0][j]=j
-
+            prev[j]=j
         for i in range(1,n+1):
+            dp[0]=i
             for j in range(1,m+1):
+                
                 if word1[i-1]==word2[j-1]:
-                    dp[i][j]=dp[i-1][j-1]
+                    dp[j]=prev[j-1]
                 else:
-                    dp[i][j]=1+min(
-                        dp[i][j-1],
-                        dp[i-1][j],
-                        dp[i-1][j-1]
+                    dp[j]=1+min(
+                        dp[j-1],
+                        prev[j],
+                        prev[j-1]
                     )
+            prev=dp[:]
 
-        return dp[n][m]
+        return prev[m]
 ```
 
 ---
