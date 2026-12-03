@@ -48,3 +48,22 @@
 *Last updated: 2026-12-03* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Binary Search
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0300-longest-increasing-subsequence) |
+<!---LeetCode Topics End-->
