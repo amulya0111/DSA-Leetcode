@@ -2,7 +2,7 @@
 
 # 🧠 Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-265-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-266-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-06--12--2026-green?style=for-the-badge)
 
@@ -17,15 +17,15 @@
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **66** |
-| 🟡 Medium | **184** |
+| 🟡 Medium | **185** |
 | 🔴 Hard | **15** |
-| **Total** | **265** |
+| **Total** | **266** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Python | **264** |
+| Python | **265** |
 | c_cpp | **1** |
 
 ## 📂 Repository Structure
@@ -48,22 +48,3 @@
 *Last updated: 2026-12-06* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0300-longest-increasing-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0300-longest-increasing-subsequence) |
-## Binary Search
-|  |
-| ------- |
-| [0300-longest-increasing-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0300-longest-increasing-subsequence) |
-## Dynamic Programming
-|  |
-| ------- |
-| [0300-longest-increasing-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0300-longest-increasing-subsequence) |
-## Longest Increasing Subsequence
-|  |
-| ------- |
-| [0300-longest-increasing-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0300-longest-increasing-subsequence) |
-<!---LeetCode Topics End-->
