@@ -44,7 +44,7 @@ LIS is {10,22,33,50,60,80}
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T17:52:05.302Z  
+**Submitted:** 2026-12-06T17:52:25.134Z  
 
 ```py
 # cook your dish here
@@ -57,7 +57,7 @@ for _ in range(t):
     # hsh=[0]*n
     for i in range(n):
         for prev in range(i):
-            if arr[i]>arr[prev]:
+            if arr[i]>=arr[prev]:
                 dp[i]=max(dp[i],1+dp[prev])
     print(max(dp))
 ```
