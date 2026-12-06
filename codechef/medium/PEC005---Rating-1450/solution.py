@@ -8,6 +8,6 @@ for _ in range(t):
     # hsh=[0]*n
     for i in range(n):
         for prev in range(i):
-            if arr[i]>arr[prev]:
+            if arr[i]>=arr[prev]:
                 dp[i]=max(dp[i],1+dp[prev])
     print(max(dp))
