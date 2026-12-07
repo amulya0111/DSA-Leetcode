@@ -49,9 +49,9 @@ Output: 1
 ## Solution
 
 **Language:** Python  
-**Runtime:** 2325 ms (beats 17.00%)  
+**Runtime:** 2556 ms (beats 8.14%)  
 **Memory:** 12.6 MB (beats 35.02%)  
-**Submitted:** 2026-12-06T17:11:53.359Z  
+**Submitted:** 2026-12-06T17:56:07.135Z  
 
 ```py
 from bisect import bisect_left 
@@ -112,7 +112,7 @@ class Solution(object):
         # return len(ans)
 
 
-        # try to print
+        # optimized simple version
         # as the no. itself can be of at least length 1, initialise dp with 1
         n=len(nums)
         dp=[1]*(n)
@@ -122,6 +122,36 @@ class Solution(object):
                 if nums[prev]<nums[i]:
                     dp[i]=max(dp[i],1+dp[prev])
         return max(dp)
+        # IN CODECHEF WE WILL INCLUDE EQUAL NUMBERS IN LIS BUT NOT IN LEETCODE
+        # HENCE < IN LEETCODE, AND <= IN CODECHEF 
+    #     # now to print the lis 
+    #     # we will use backtrack
+    #     n=len(nums)
+    #     dp=[1]*(n)
+    #     hsh=[0]*n
+    #     last_i=0
+    #     maxi=1
+    #     for i in range(n):
+    #         hsh[i]=i
+    #         for prev in range(i):
+    #             if nums[prev]<nums[i] and 1+dp[prev]> dp[i]:
+    #                 dp[i]=max(dp[i],1+dp[prev])
+    #                 hsh[i]=prev
+    #             # nothing speacial , we just want the longest's prev value , instead of putting two conditions we used this way 
+    #         if dp[i]>maxi:
+    #             maxi=dp[i]
+    #             last_i=i
+    #     ans=[]
+    #     while hsh[last_i]!=last_i:
+    #         ans.append(nums[last_i])
+    #         last_i=hsh[last_i]
+
+    #     ans.append(nums[last_i])
+
+    #     ans.reverse()
+    #     print(ans)
+    #     # return max(dp)
+    # find([5,4,22,10,16,2,0,18],8)
 ```
 
 ---
