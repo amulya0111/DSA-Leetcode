@@ -82,16 +82,17 @@ The total profit is: 1 + 3 = 4
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-14T15:10:06.888Z  
+**Submitted:** 2026-12-09T07:37:33.439Z  
 
 ```py
 def calculateMaxProfit(stockPrices: list[int], transactionFee: int) -> int:
     n=len(stockPrices)
-    dp=[0]*2
+    buy=sell=0
+    # remember we gotta go in reverse loop
     for i in range(n-1,-1,-1):
-        dp[1]=max(-stockPrices[i]+dp[0],0+dp[1])
-        dp[0]=max(stockPrices[i]+dp[1]-transactionFee,0+dp[0])
-    return dp[1]
+        buy=max(buy,sell-stockPrices[i])
+        sell=max(sell,buy+stockPrices[i]-transactionFee)
+    return buy
 ```
 
 ---
