@@ -1,7 +1,8 @@
 def calculateMaxProfit(stockPrices: list[int], transactionFee: int) -> int:
     n=len(stockPrices)
-    dp=[0]*2
+    buy=sell=0
+    # remember we gotta go in reverse loop
     for i in range(n-1,-1,-1):
-        dp[1]=max(-stockPrices[i]+dp[0],0+dp[1])
-        dp[0]=max(stockPrices[i]+dp[1]-transactionFee,0+dp[0])
-    return dp[1]
+        buy=max(buy,sell-stockPrices[i])
+        sell=max(sell,buy+stockPrices[i]-transactionFee)
+    return buy
