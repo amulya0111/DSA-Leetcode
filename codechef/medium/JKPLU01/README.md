@@ -82,7 +82,7 @@ The total profit is: 1 + 3 = 4
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T07:37:33.439Z  
+**Submitted:** 2026-12-09T07:38:07.931Z  
 
 ```py
 def calculateMaxProfit(stockPrices: list[int], transactionFee: int) -> int:
