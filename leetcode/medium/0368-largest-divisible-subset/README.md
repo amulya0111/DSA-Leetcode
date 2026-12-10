@@ -43,38 +43,41 @@ Output: [1,2,4,8]
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 13 MB  
-**Submitted:** 2026-12-08T17:33:47.212Z  
+**Runtime:** 238 ms (beats 63.53%)  
+**Memory:** 12.5 MB (beats 15.41%)  
+**Submitted:** 2026-12-10T18:29:05.255Z  
 
 ```py
 class Solution(object):
     def largestDivisibleSubset(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: List[int]
-        """
         nums.sort()
-        dp=[-1]*len(nums)
-        def findsubset(ind,path,nums,largest,dp):
-            if ind==len(nums):
-                return path[:] 
-            if len(path)!=0 and nums[ind]%path[-1]!=0:
-                return findsubset(ind+1,path,nums,largest,dp)
-            path.append(nums[ind])
-            if len(largest)<len(path):
-                largest=path[:]
-            
-            if dp[ind]!=-1:
-                return dp[ind]
-            pick=findsubset(ind+1,path,nums,largest,dp)
-            path.pop()
-            notpick=findsubset(ind+1,path,nums,largest,dp)
-            dp[ind]=pick if len(pick)>len(notpick) else notpick
-            return dp[ind]
-        return findsubset(0,[],nums,[],dp)
+        n=len(nums)
 
+        dp=[1]*n
+        hsh=[i for i in range(n)]
 
+        maxi=1
+        last_i=0
+
+        for i in range(n):
+            for prev in range(i):
+                if nums[i]%nums[prev]==0 and 1+dp[prev]>dp[i]:
+                    dp[i]=1+dp[prev]
+                    hsh[i]=prev
+
+            if dp[i]>maxi:
+                maxi=dp[i]
+                last_i=i
+
+        ans=[]
+        while hsh[last_i]!=last_i:
+            ans.append(nums[last_i])
+            last_i=hsh[last_i]
+
+        ans.append(nums[last_i])
+        ans.reverse()
+
+        return ans
 ```
 
 ---
