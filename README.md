@@ -48,3 +48,22 @@
 *Last updated: 2026-12-10* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0879-profitable-schemes](https://github.com/amulya0111/DSA-Leetcode/tree/master/0879-profitable-schemes) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0879-profitable-schemes](https://github.com/amulya0111/DSA-Leetcode/tree/master/0879-profitable-schemes) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0879-profitable-schemes](https://github.com/amulya0111/DSA-Leetcode/tree/master/0879-profitable-schemes) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0879-profitable-schemes](https://github.com/amulya0111/DSA-Leetcode/tree/master/0879-profitable-schemes) |
+<!---LeetCode Topics End-->
