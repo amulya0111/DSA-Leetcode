@@ -48,3 +48,30 @@
 *Last updated: 2026-12-14* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1048-longest-string-chain](https://github.com/amulya0111/DSA-Leetcode/tree/master/1048-longest-string-chain) |
+## Hash Table
+|  |
+| ------- |
+| [1048-longest-string-chain](https://github.com/amulya0111/DSA-Leetcode/tree/master/1048-longest-string-chain) |
+## Two Pointers
+|  |
+| ------- |
+| [1048-longest-string-chain](https://github.com/amulya0111/DSA-Leetcode/tree/master/1048-longest-string-chain) |
+## String
+|  |
+| ------- |
+| [1048-longest-string-chain](https://github.com/amulya0111/DSA-Leetcode/tree/master/1048-longest-string-chain) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1048-longest-string-chain](https://github.com/amulya0111/DSA-Leetcode/tree/master/1048-longest-string-chain) |
+## Sorting
+|  |
+| ------- |
+| [1048-longest-string-chain](https://github.com/amulya0111/DSA-Leetcode/tree/master/1048-longest-string-chain) |
+<!---LeetCode Topics End-->
