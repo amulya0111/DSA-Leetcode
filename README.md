@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-286-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-287-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--19-green?style=for-the-badge)
 
@@ -19,15 +19,15 @@
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **67** |
-| 🟡 Medium | **200** |
+| 🟡 Medium | **201** |
 | 🔴 Hard | **19** |
-| **Total** | **286** |
+| **Total** | **287** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Python | **285** |
+| Python | **286** |
 | c_cpp | **1** |
 
 ## 📂 Repository Structure
@@ -52,22 +52,3 @@
 *Last updated: 2026-12-19* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0368-largest-divisible-subset](https://github.com/amulya0111/DSA-Leetcode/tree/master/0368-largest-divisible-subset) |
-## Math
-|  |
-| ------- |
-| [0368-largest-divisible-subset](https://github.com/amulya0111/DSA-Leetcode/tree/master/0368-largest-divisible-subset) |
-## Dynamic Programming
-|  |
-| ------- |
-| [0368-largest-divisible-subset](https://github.com/amulya0111/DSA-Leetcode/tree/master/0368-largest-divisible-subset) |
-## Sorting
-|  |
-| ------- |
-| [0368-largest-divisible-subset](https://github.com/amulya0111/DSA-Leetcode/tree/master/0368-largest-divisible-subset) |
-<!---LeetCode Topics End-->
