@@ -53,6 +53,7 @@
 ## Array
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [1048-longest-string-chain](https://github.com/amulya0111/DSA-Leetcode/tree/master/1048-longest-string-chain) |
 ## Hash Table
 |  |
@@ -69,9 +70,18 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [1048-longest-string-chain](https://github.com/amulya0111/DSA-Leetcode/tree/master/1048-longest-string-chain) |
 ## Sorting
 |  |
 | ------- |
 | [1048-longest-string-chain](https://github.com/amulya0111/DSA-Leetcode/tree/master/1048-longest-string-chain) |
+## Binary Search
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
