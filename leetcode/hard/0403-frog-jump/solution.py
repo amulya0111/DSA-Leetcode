@@ -33,3 +33,4 @@ class Solution(object):
         if stones[1]!=1:
             return False    
         return find(1,1,stones,dic,dp)
+        # dimaaag ka bhang bhosdaaaaaaaaaaaaaaaaaaaaaaaaaaaa
