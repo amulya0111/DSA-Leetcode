@@ -44,9 +44,9 @@ Explanation: There is no way to jump to the last stone as the gap between the 5t
 ## Solution
 
 **Language:** Python  
-**Runtime:** 376 ms (beats 11.58%)  
+**Runtime:** 386 ms (beats 11.58%)  
 **Memory:** 46.3 MB (beats 5.02%)  
-**Submitted:** 2026-12-21T15:20:58.300Z  
+**Submitted:** 2026-12-21T15:21:23.798Z  
 
 ```py
 class Solution(object):
@@ -84,6 +84,7 @@ class Solution(object):
         if stones[1]!=1:
             return False    
         return find(1,1,stones,dic,dp)
+        # dimaaag ka bhang bhosdaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 ```
 
 ---
