@@ -52,3 +52,14 @@
 *Last updated: 2026-12-21* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0403-frog-jump](https://github.com/amulya0111/DSA-Leetcode/tree/master/0403-frog-jump) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0403-frog-jump](https://github.com/amulya0111/DSA-Leetcode/tree/master/0403-frog-jump) |
+<!---LeetCode Topics End-->
