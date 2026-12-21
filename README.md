@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-295-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-296-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-3_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--21-green?style=for-the-badge)
 
@@ -20,14 +20,14 @@
 |:---:|:---:|
 | 🟢 Easy | **69** |
 | 🟡 Medium | **206** |
-| 🔴 Hard | **20** |
-| **Total** | **295** |
+| 🔴 Hard | **21** |
+| **Total** | **296** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Python | **294** |
+| Python | **295** |
 | c_cpp | **1** |
 
 ## 📂 Repository Structure
@@ -52,14 +52,3 @@
 *Last updated: 2026-12-21* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0403-frog-jump](https://github.com/amulya0111/DSA-Leetcode/tree/master/0403-frog-jump) |
-## Dynamic Programming
-|  |
-| ------- |
-| [0403-frog-jump](https://github.com/amulya0111/DSA-Leetcode/tree/master/0403-frog-jump) |
-<!---LeetCode Topics End-->
