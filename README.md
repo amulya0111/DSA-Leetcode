@@ -52,3 +52,18 @@
 *Last updated: 2026-12-23* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/amulya0111/DSA-Leetcode/tree/master/2262-total-appeal-of-a-string) |
+## String
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/amulya0111/DSA-Leetcode/tree/master/2262-total-appeal-of-a-string) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/amulya0111/DSA-Leetcode/tree/master/2262-total-appeal-of-a-string) |
+<!---LeetCode Topics End-->
