@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-297-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-298-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--23-green?style=for-the-badge)
 
@@ -20,14 +20,14 @@
 |:---:|:---:|
 | 🟢 Easy | **69** |
 | 🟡 Medium | **206** |
-| 🔴 Hard | **22** |
-| **Total** | **297** |
+| 🔴 Hard | **23** |
+| **Total** | **298** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Python | **296** |
+| Python | **297** |
 | c_cpp | **1** |
 
 ## 📂 Repository Structure
@@ -52,18 +52,3 @@
 *Last updated: 2026-12-23* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [2262-total-appeal-of-a-string](https://github.com/amulya0111/DSA-Leetcode/tree/master/2262-total-appeal-of-a-string) |
-## String
-|  |
-| ------- |
-| [2262-total-appeal-of-a-string](https://github.com/amulya0111/DSA-Leetcode/tree/master/2262-total-appeal-of-a-string) |
-## Dynamic Programming
-|  |
-| ------- |
-| [2262-total-appeal-of-a-string](https://github.com/amulya0111/DSA-Leetcode/tree/master/2262-total-appeal-of-a-string) |
-<!---LeetCode Topics End-->
