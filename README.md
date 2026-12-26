@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-299-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-300-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--26-green?style=for-the-badge)
 
@@ -19,15 +19,15 @@
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **69** |
-| 🟡 Medium | **207** |
+| 🟡 Medium | **208** |
 | 🔴 Hard | **23** |
-| **Total** | **299** |
+| **Total** | **300** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Python | **298** |
+| Python | **299** |
 | c_cpp | **1** |
 
 ## 📂 Repository Structure
@@ -52,14 +52,3 @@
 *Last updated: 2026-12-26* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## String
-|  |
-| ------- |
-| [0516-longest-palindromic-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0516-longest-palindromic-subsequence) |
-## Dynamic Programming
-|  |
-| ------- |
-| [0516-longest-palindromic-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0516-longest-palindromic-subsequence) |
-<!---LeetCode Topics End-->
