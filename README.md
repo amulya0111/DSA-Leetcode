@@ -52,3 +52,14 @@
 *Last updated: 2026-12-23* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [0516-longest-palindromic-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0516-longest-palindromic-subsequence) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0516-longest-palindromic-subsequence](https://github.com/amulya0111/DSA-Leetcode/tree/master/0516-longest-palindromic-subsequence) |
+<!---LeetCode Topics End-->
