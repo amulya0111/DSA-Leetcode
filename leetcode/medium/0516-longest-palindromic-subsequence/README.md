@@ -40,9 +40,9 @@ Explanation: One possible longest palindromic subsequence is "bb".
 ## Solution
 
 **Language:** Python  
-**Runtime:** 1732 ms (beats 25.10%)  
-**Memory:** 33.4 MB (beats 24.67%)  
-**Submitted:** 2026-12-26T15:11:16.208Z  
+**Runtime:** 1328 ms (beats 36.79%)  
+**Memory:** 12.3 MB (beats 85.50%)  
+**Submitted:** 2026-12-26T15:14:33.495Z  
 
 ```py
 class Solution(object):
@@ -63,15 +63,27 @@ class Solution(object):
         #     return max(check(i-1,j-1,s,p),check(i-1,j,s,p),check(i,j-1,s,p))
         # return check(n-1,m-1,s,p)
 
-        # tabulated
-        dp=[[0]*(m+1) for i in range(n+1)]
+        # # tabulated
+        # dp=[[0]*(m+1) for i in range(n+1)]
+        # for i in range(n-1,-1,-1):
+        #     for j in range(m-1,-1,-1):
+        #         if s[i]==p[j]:
+        #             dp[i][j]=1+dp[i+1][j+1]
+        #         else:
+        #             dp[i][j]=max(dp[i+1][j+1],dp[i+1][j],dp[i][j+1])
+        # return dp[0][0]
+
+        # single array 
+        dp=[0]*(n+1)
+        prev=[0]*(n+1)
         for i in range(n-1,-1,-1):
             for j in range(m-1,-1,-1):
                 if s[i]==p[j]:
-                    dp[i][j]=1+dp[i+1][j+1]
+                    dp[j]=1+prev[j+1]
                 else:
-                    dp[i][j]=max(dp[i+1][j+1],dp[i+1][j],dp[i][j+1])
-        return dp[0][0]
+                    dp[j]=max(prev[j+1],prev[j],dp[j+1])
+            prev=dp[:]
+        return prev[0]
 ```
 
 ---
