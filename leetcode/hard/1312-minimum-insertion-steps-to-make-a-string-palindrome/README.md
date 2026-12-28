@@ -51,9 +51,9 @@ Explanation: Inserting 5 characters the string becomes "leetcodocteel".
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 11.9 MB  
-**Submitted:** 2026-12-28T12:51:10.328Z  
+**Runtime:** 751 ms (beats 51.49%)  
+**Memory:** 14.4 MB (beats 47.52%)  
+**Submitted:** 2026-12-28T12:51:18.288Z  
 
 ```py
 class Solution(object):
@@ -85,11 +85,11 @@ class Solution(object):
         dp=[[0]*(n+1) for i in range(n+1)]
         for i in range(n-1,-1,-1):
             for j in range(n-1,-1,-1):
-                if s[i]==p[i]:
+                if s[i]==p[j]:
                     dp[i][j]=1+dp[i+1][j+1]
                 else:
                     dp[i][j]=max(dp[i+1][j],dp[i][j+1])
-        return dp[0][0]
+        return n-dp[0][0]
 ```
 
 ---
