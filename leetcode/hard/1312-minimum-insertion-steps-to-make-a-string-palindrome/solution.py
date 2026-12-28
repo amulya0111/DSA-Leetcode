@@ -32,3 +32,16 @@ class Solution(object):
                 else:
                     dp[i][j]=max(dp[i+1][j],dp[i][j+1])
         return n-dp[0][0]
+
+        # singleeeeeeeeeee arrrrrayyyyyyyyyy wooooohoooooooo
+        dp=[0]*(n+1)
+        prev=[0]*(n+1)
+
+        for i in range(n-1,-1,-1):
+            for j in range(n-1,-1,-1):
+                if s[i]==p[j]:
+                    dp[j]=1+prev[j+1]
+                else:
+                    dp[j]=max(prev[j],dp[j+1])
+            prev=dp[:]
+        return n-prev[0]
