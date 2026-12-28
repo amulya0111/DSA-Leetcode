@@ -23,15 +23,15 @@ class Solution(object):
         #     return max(lcs(i-1,j,s,p),lcs(i,j-1,s,p))
         # return n-lcs(n-1,n-1,s,p)
 
-        # tabulate
-        dp=[[0]*(n+1) for i in range(n+1)]
-        for i in range(n-1,-1,-1):
-            for j in range(n-1,-1,-1):
-                if s[i]==p[j]:
-                    dp[i][j]=1+dp[i+1][j+1]
-                else:
-                    dp[i][j]=max(dp[i+1][j],dp[i][j+1])
-        return n-dp[0][0]
+        # # tabulate
+        # dp=[[0]*(n+1) for i in range(n+1)]
+        # for i in range(n-1,-1,-1):
+        #     for j in range(n-1,-1,-1):
+        #         if s[i]==p[j]:
+        #             dp[i][j]=1+dp[i+1][j+1]
+        #         else:
+        #             dp[i][j]=max(dp[i+1][j],dp[i][j+1])
+        # return n-dp[0][0]
 
         # singleeeeeeeeeee arrrrrayyyyyyyyyy wooooohoooooooo
         dp=[0]*(n+1)
