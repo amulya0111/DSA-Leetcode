@@ -42,9 +42,9 @@ Output: true
 ## Solution
 
 **Language:** Python  
-**Runtime:** 27 ms (beats 5.72%)  
-**Memory:** 17.9 MB (beats 48.03%)  
-**Submitted:** 2026-12-31T16:53:11.967Z  
+**Runtime:** 28 ms (beats 5.80%)  
+**Memory:** 18 MB (beats 7.56%)  
+**Submitted:** 2027-01-01T17:19:26.415Z  
 
 ```py
 # Definition for a binary tree node.
