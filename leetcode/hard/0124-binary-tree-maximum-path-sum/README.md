@@ -40,9 +40,9 @@ Explanation: The optimal path is 15 -> 20 -> 7 with a path sum of 15 + 20 + 7 = 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 12.6 MB  
-**Submitted:** 2027-01-02T11:14:32.891Z  
+**Runtime:** 25 ms (beats 53.55%)  
+**Memory:** 25.5 MB (beats 19.67%)  
+**Submitted:** 2027-01-02T11:14:38.070Z  
 
 ```py
 # Definition for a binary tree node.
@@ -56,7 +56,7 @@ class Solution(object):
         """
         important: remember to not take maxi as int, as it is immutable in functions
         """
-        maxi=[0]
+        maxi=[float('-inf')]
         def height(root,maxi):
             if root is None:
                 return 0
