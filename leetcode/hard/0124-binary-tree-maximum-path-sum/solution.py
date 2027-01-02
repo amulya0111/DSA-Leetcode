@@ -9,7 +9,7 @@ class Solution(object):
         """
         important: remember to not take maxi as int, as it is immutable in functions
         """
-        maxi=[0]
+        maxi=[float('-inf')]
         def height(root,maxi):
             if root is None:
                 return 0
