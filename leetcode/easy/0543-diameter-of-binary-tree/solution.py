@@ -17,6 +17,6 @@ class Solution(object):
             lh=h(root.left,maxi)
             rh=h(root.right,maxi)
             maxi[0]=max(lh+rh,maxi[0])
-            return max(h(lh,maxi),h(rh,maxi))+1
+            return max(lh,rh)+1
         h(root,maxi)
         return maxi[0]
