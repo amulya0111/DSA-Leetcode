@@ -39,9 +39,9 @@ Output: 1
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 12.5 MB  
-**Submitted:** 2027-01-02T10:34:46.114Z  
+**Runtime:** 15 ms (beats 82.00%)  
+**Memory:** 26.4 MB (beats 40.33%)  
+**Submitted:** 2027-01-02T10:34:51.001Z  
 
 ```py
 # Definition for a binary tree node.
@@ -63,7 +63,7 @@ class Solution(object):
             lh=h(root.left,maxi)
             rh=h(root.right,maxi)
             maxi[0]=max(lh+rh,maxi[0])
-            return max(h(lh,maxi),h(rh,maxi))+1
+            return max(lh,rh)+1
         h(root,maxi)
         return maxi[0]
 ```
